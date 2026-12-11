@@ -1,3 +1,4 @@
 Initialize CWVJ platform
 Add CWVJ core configuration
 Add CWVJ authentication module
+Fix CWVJ authentication validation logic
