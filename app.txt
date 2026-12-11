@@ -1,1 +1,2 @@
 Initialize CWVJ platform
+Add CWVJ core configuration
